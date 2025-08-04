@@ -1,0 +1,2 @@
+# Proyecto_Integrador_Deteccion_Fracturas_Cervicales
+Proyecto integrador Deteccion de Fracturas Vertebrales, Cervicales
